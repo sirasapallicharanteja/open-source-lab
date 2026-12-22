@@ -1,0 +1,5 @@
+- GitHub username: sirasapallicharanteja
+- A tool I use: Streamlit
+- Its license: Apache License 2.0
+- Link to its license file: https://github.com/streamlit/streamlit/blob/develop/LICENSE
+- One thing its CONTRIBUTING file asks: For larger changes, you need a maintainer's approval on an issue or discussion before opening a pull request, but small fixes can be submitted right away.
